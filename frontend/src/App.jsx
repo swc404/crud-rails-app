@@ -28,6 +28,13 @@ function App() {
 
       <hr />
 
+      {/* Botón actualizar */}
+      <div style={{ textAlign: "center", margin: "20px" }}>
+        <button onClick={cargarUsuarios}>
+          🔄 Actualizar lista
+        </button>
+      </div>
+
       {/* Lista de usuarios */}
       <UserList usuarios={usuarios} onUserDeleted={cargarUsuarios} />
     </>
