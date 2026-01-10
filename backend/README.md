@@ -22,3 +22,30 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+# CRUD con Rails + React
+
+Aplicación CRUD fullstack desarrollada con:
+
+## Tecnologías
+- Ruby on Rails (API)
+- React (Vite)
+- PostgreSQL / MySQL
+- Fetch API
+- CSS puro
+
+## Funcionalidades
+- Crear usuarios
+- Listar usuarios
+- Eliminar usuarios
+- Comunicación frontend-backend
+- Confirmación al eliminar
+
+## Capturas
+(Agrega screenshots)
+
+## Cómo ejecutar el proyecto
+
+### Backend
+```bash
+rails s

@@ -44,6 +44,6 @@ class UsuariosController < ApplicationController
   end
 
   def usuario_params
-    params.require(:usuario).permit(:nombre, :correo, :telefono)
+    params.require(:usuario).permit(:nombre, :email, :telefono)
   end
 end

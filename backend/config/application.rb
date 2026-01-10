@@ -16,12 +16,17 @@ module Backend
     # Common ones are `templates`, `generators`, or `middleware`, for example.
     config.autoload_lib(ignore: %w[assets tasks])
 
-    # Configuration for the application, engines, and railties goes here.
-    #
-    # These settings can be overridden in specific environments using the files
-    # in config/environments, which are processed later.
-    #
-    # config.time_zone = "Central Time (US & Canada)"
-    # config.eager_load_paths << Rails.root.join("extras")
+    # ======================
+    #        CORS
+    # ======================
+    config.middleware.insert_before 0, Rack::Cors do
+      allow do
+        origins "*"  # Puedes restringirlo más adelante (por ejemplo: "http://localhost:5173")
+        resource "*",
+                 headers: :any,
+                 methods: [:get, :post, :put, :patch, :delete, :options, :head]
+      end
+    end
+    # ======================
   end
 end
